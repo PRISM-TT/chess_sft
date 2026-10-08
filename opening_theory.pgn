@@ -1,0 +1,1188 @@
+[Event "Sicilian Defense: Scheveningen Variation, Classical Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B85"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be2 a6 7. O-O Nf6 8.
+Be3 Be7 9. f4 d6 10. Qe1 O-O
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Dragon Variation, Yugoslav Attack, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B77"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2
+Nc6 9. Bc4 Bd7 10. Bb3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Sozin Attack, Main Line, Sherbakov Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B89"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Bc4 e6 7. Be3 Be7 8.
+Bb3 O-O 9. O-O Na5 10. f4 b6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Najdorf Variation, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B99"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3
+Qc7 9. O-O-O Nbd7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation, Novosibirsk Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B33"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Bg5 a6 8.
+Na3 b5 9. Bxf6 gxf6 10. Nd5 Bg7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B33"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Bg5 a6 8.
+Na3 b5 9. Bxf6 gxf6 10. Nd5 f5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Dragon Variation, Classical Variation, Maróczy Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B74"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8.
+Be3 Nc6 9. Nb3 Be6 10. f4 Na5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation, Chelyabinsk Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B33"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e5 6. Ndb5 d6 7. Bg5 a6 8.
+Na3 b5 9. Nd5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Dragon Variation, Yugoslav Attack, Panov Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B76"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2
+Nc6 9. g4
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Richter-Rauzer Variation, Classical Variation, Kantscher Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B63"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Bg5 e6 7. Qd2 Be7 8.
+O-O-O Nxd4 9. Qxd4 a6 10. f4 b5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Dragon Variation, Yugoslav Attack, Old Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B78"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2
+Nc6 9. Bc4 Bd7 10. O-O-O Rc8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Dragon Variation, Yugoslav Attack, Czerniak Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B77"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 Nc6 8. Qd2
+O-O 9. Bc4 Nxd4 10. Bxd4 Be6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Dragon Variation, Yugoslav Attack, Chinese Dragon"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B78"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 O-O 8. Qd2
+Nc6 9. Bc4 Bd7 10. O-O-O Rb8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Sicilian Defense: Dragon Variation, Classical Variation, Tartakower Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B74"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8.
+Be3 Nc6 9. Nb3 Be6 10. f4 Qc8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Open, Classical Defense, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C83"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 7. Re1 b5 8. Bb3
+d5 9. dxe5 Be6 10. c3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Open, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C80"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5
+Be6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Closed, Breyer Defense, Zaitsev Hybrid"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C95"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3
+O-O 9. h3 Nb8 10. d4 Nbd7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Closed, Chigorin Defense"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C96"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3
+O-O 9. h3 Na5 10. Bc2 c5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Closed, Breyer Defense, Quiet Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C94"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3
+O-O 9. h3 Nb8 10. d3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Closed, Breyer"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C95"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3
+O-O 9. h3 Nb8 10. d4
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Closed, Zaitsev System"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C92"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3
+O-O 9. h3 Re8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Ruy Lopez: Closed, Karpov Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C92"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3
+O-O 9. h3 Nd7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Italian Game: Classical Variation, Giuoco Pianissimo, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C54"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Re1 a6 8. Bb3
+Ba7 9. h3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Italian Game: Evans Gambit, McDonnell Defense, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C51"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Bc5 6. d4 exd4 7. O-O d6 8.
+cxd4 Bb6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Italian Game: Classical Variation, Greco Gambit, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C54"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 Nxe4 8.
+O-O Bxc3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Italian Game: Evans Gambit, Paulsen Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C51"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Bc5 6. d4 exd4 7. O-O d6 8.
+cxd4 Bb6 9. d5 Na5 10. Bb2 Ne7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Italian Game: Evans Gambit, Ulvestad Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C51"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Bc5 6. d4 exd4 7. O-O d6 8.
+cxd4 Bb6 9. d5 Na5 10. Bb2
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Italian Game: Evans Gambit, Göring Attack"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C51"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Bc5 6. d4 exd4 7. O-O d6 8.
+cxd4 Bb6 9. Nc3 Na5 10. Bg5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "French Defense: Winawer Variation, Poisoned Pawn Variation, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C18"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. a3 Bxc3+ 6. bxc3 Ne7 7. Qg4 Qc7 8.
+Qxg7 Rg8 9. Qxh7 cxd4 10. Ne2
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "French Defense: Tarrasch Variation, Open System, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C09"]
+
+1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 exd5 5. Ngf3 Nc6 6. Bb5 Bd6 7. dxc5 Bxc5 8.
+O-O Ne7 9. c3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "French Defense: Classical Variation, Stahlberg Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C14"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. Bg5 Be7 5. e5 Nfd7 6. Bxe7 Qxe7 7. f4 O-O 8.
+Nf3 c5 9. Qd2 Nc6 10. O-O-O c4
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "French Defense: Winawer Variation, Poisoned Pawn Variation, Paoli Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C18"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. a3 Bxc3+ 6. bxc3 Ne7 7. Qg4 Qc7 8.
+Qxg7 Rg8 9. Qxh7 cxd4 10. Kd1
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "French Defense: Winawer Variation, Poisoned Pawn Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C18"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. a3 Bxc3+ 6. bxc3 Ne7 7. Qg4 cxd4 8.
+Qxg7 Rg8 9. Qxh7 Nbc6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "French Defense: Advance Variation, Milner-Barry Gambit, Sørensen Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C02"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 cxd4 7. cxd4 Bd7 8. O-O
+Nxd4 9. Ng5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Caro-Kann Defense: Karpov Variation, Modern Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B17"]
+
+1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Ng5 Ngf6 6. Bd3 e6 7. N1f3 Bd6 8.
+Qe2 h6 9. Ne4 Nxe4 10. Qxe4
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Caro-Kann Defense: Panov Attack"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B14"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nc6 5. Nc3 Nf6 6. Nf3 e6 7. cxd5 exd5 8.
+Bb5 Bd6 9. Bg5 O-O 10. O-O
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Caro-Kann Defense: Tartakower Variation, Perlis Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B15"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 O-O 8.
+Qc2 h6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Gambit Accepted: Classical Defense, Alekhine System, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D29"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Qe2 b5 8. Bb3
+Bb7 9. Nc3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Gambit Declined: Orthodox Defense, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D63"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 Nbd7 6. Nf3 O-O 7. Rc1 h6 8. Bh4
+c5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Gambit Accepted: Classical Defense, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D27"]
+
+1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 a6 6. Nc3 b5 7. Bb3 Bb7 8. O-O
+c5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Gambit Declined: Lasker Defense, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D57"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 h6 6. Bh4 O-O 7. e3 Ne4 8. Bxe7
+Qxe7 9. cxd5 Nxc3 10. bxc3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D65"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Qc2
+a6 9. cxd5 exd5 10. Bd3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D61"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 a6 8. cxd5
+exd5 9. Bd3 Re8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Gambit Declined: Orthodox Defense, Fianchetto Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D66"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c6 5. Nf3 Be7 6. e3 Nbd7 7. Rc1 O-O 8. Bd3
+dxc4 9. Bxc4 b5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Slav Defense: Czech Variation, Classical System, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D19"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4 Bb4 8. O-O
+O-O 9. Qe2
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Semi-Slav Defense: Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D46"]
+
+1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 b6 7. b3 Bb7 8. Bd3
+Be7 9. O-O O-O 10. Bb2
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Semi-Slav Defense: Meran Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D48"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 Nf6 5. Nf3 a6 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3
+c5 9. O-O Bb7 10. Qe2 Nbd7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Slav Defense: Czech Variation, Dutch Variation, Sämisch Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D19"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4 Bb4 8. O-O
+O-O 9. Qe2 Ne4 10. g4
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Semi-Slav Defense: Meran Variation, Reynolds' Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D48"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3
+a6 9. e4 c5 10. d5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "King's Indian Defense: Fianchetto Variation, Classical Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E69"]
+
+1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nbd7 7. Nc3 e5 8. e4
+c6 9. h3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "King's Indian Defense: Sämisch Variation, Panno Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E84"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 Nc6 7. Nge2 a6 8. Qd2
+Rb8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "King's Indian Defense: Sämisch Variation, Closed Variation, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E89"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. Nge2 c6 8. d5
+cxd5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "King's Indian Defense: Orthodox Variation, Positional Defense, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E96"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nbd7 8. Re1
+c6 9. Bf1 a5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "King's Indian Defense: Fianchetto Variation, Yugoslav Variation, Exchange Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E65"]
+
+1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O c5 7. Nc3 Nc6 8. dxc5
+dxc5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Nimzo-Indian Defense: Sämisch Variation, Botvinnik Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E24"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. e3 O-O 8. cxd5
+Nxd5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Nimzo-Indian Defense: Rubinstein System, Hübner Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E41"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. Nf3 Bxc3+ 7. bxc3 d6 8.
+O-O O-O
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Nimzo-Indian Defense: Classical Variation, Noa Variation, San Remo Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E37"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Ne4 7. Qc2 Nc6 8.
+e3 e5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Nimzo-Indian Defense: Sämisch Variation, Capablanca Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E29"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. a3 Bxc3+ 7. bxc3 O-O 8.
+Ne2 b6 9. e4 Ne8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Grünfeld Defense: Exchange Variation, Modern Exchange Variation, Pawn Grab Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D85"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Nf3 c5 8.
+Rb1 O-O 9. Be2 Nc6 10. d5 Bxc3+
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Grünfeld Defense: Russian Variation, Yugoslav Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D99"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nf3 Bg7 5. Qb3 dxc4 6. Qxc4 O-O 7. e4 Bg4 8.
+Be3 Nfd7 9. Qb3 c5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Grünfeld Defense: Exchange Variation, Larsen Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "D86"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 O-O 8.
+Ne2 Qd7 9. O-O b6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Catalan Opening: Closed, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E09"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. g3 Be7 5. Bg2 O-O 6. O-O c6 7. Qc2 b6 8. Nbd2
+Bb7 9. e4 Nbd7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Catalan Opening: Closed, Sokolsky Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E09"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O Nbd7 7. Qc2 c6 8. Nbd2
+b6 9. b3 a5 10. Bb2 Ba6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Catalan Opening: Closed"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E08"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 Be7 5. Nf3 O-O 6. O-O Nbd7 7. Qc2 c6 8. Bf4
+b6 9. Nbd2 Bb7 10. e4
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "English Opening: King's English Variation, Botvinnik System, Prickly Pawn Pass System"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "A10"]
+
+1. c4 g6 2. Nc3 Bg7 3. g3 Nf6 4. Bg2 O-O 5. e4 d6 6. Nge2 e5 7. O-O c6 8. d3 a6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "English Opening: Symmetrical, Hedgehog, Flexible Formation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "A30"]
+
+1. c4 e6 2. Nf3 c5 3. Nc3 Nf6 4. g3 b6 5. Bg2 Bb7 6. O-O Be7 7. d4 cxd4 8. Qxd4
+d6 9. Rd1 a6 10. b3 Nbd7
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Petrov's Defense: Classical Attack, Chigorin Variation, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C42"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Nc6 7. O-O Be7 8. c4
+Nb4 9. Be2
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Petrov's Defense: Classical Attack, Maróczy Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C42"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Be7 7. O-O Nc6 8.
+Re1 Bg4 9. c3 f5 10. c4 Bh4
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Petrov's Defense: Classical Attack, Chigorin Variation, Browne Attack"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C42"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Nc6 7. O-O Be7 8. c4
+Nb4 9. cxd5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Scotch Game: Rosenthal Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C45"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qh4 5. Nb5 Bb4+ 6. Bd2 Qxe4+ 7. Be2 Kd8
+8. O-O Bxd2 9. Nxd2 Qg6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Scotch Game: Hanneken Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C44"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bb4+ 5. c3 dxc3 6. O-O cxb2 7. Bxb2 Nf6
+8. Ng5 O-O 9. e5 Nxe5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Vienna Game: Stanley Variation, Frankenstein-Dracula Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C27"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6 6. Nb5 g6 7. Qf3 f5 8.
+Qd5 Qe7 9. Nxc7+ Kd8 10. Nxa8 b6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Vienna Game: Hamppe-Muzio, Dubois Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C25"]
+
+1. e4 e5 2. Nc3 Nc6 3. f4 exf4 4. Nf3 g5 5. Bc4 g4 6. O-O gxf3 7. Qxf3 Ne5 8.
+Qxf4 Qf6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "King's Gambit Accepted: Greco Gambit"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C38"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 Bg7 5. h4 h6 6. d4 d6 7. Nc3 c6 8. hxg5
+hxg5 9. Rxh8 Bxh8 10. Ne5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "King's Gambit Declined: Falkbeer Countergambit, Alapin Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C32"]
+
+1. e4 e5 2. f4 d5 3. exd5 e4 4. d3 Nf6 5. dxe4 Nxe4 6. Nf3 Bc5 7. Qe2 Bf2+ 8.
+Kd1 Qxd5+ 9. Nfd2
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Dutch Defense: Stonewall Variation, Chekhover Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "A95"]
+
+1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. Nc3 c6 8. Qc2
+Qe8 9. Bg5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Benoni Defense: Four Pawns Attack, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "A69"]
+
+1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. f4 Bg7 8. Nf3
+O-O 9. Be2 Nbd7 10. O-O Re8
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Benoni Defense: Classical Variation, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "A73"]
+
+1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 d6 6. e4 g6 7. Nf3 Bg7 8. Be2
+O-O 9. O-O
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Benko Gambit Accepted: Yugoslav"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "A59"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 g6 6. Nc3 Bxa6 7. e4 Bxf1 8.
+Kxf1 d6 9. Nge2
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Indian Defense: Classical Variation, Traditional Variation, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E19"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Nc3 Ne4 8. Qc2
+Nxc3 9. Qxc3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Queen's Indian Defense: Spassky System3"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E14"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 c5 6. Nc3 cxd4 7. exd4 Be7 8. O-O
+d5 9. cxd5 Nxd5
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Bogo-Indian Defense: Retreat Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "E11"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. g3 Bb4+ 5. Bd2 Be7 6. Bg2 O-O 7. O-O c6 8. Qc2
+Nbd7 9. Bf4 b6 10. Nbd2 Ba6
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Alekhine Defense: Exchange Variation, Voronezh Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "B03"]
+
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. c4 Nb6 5. exd6 cxd6 6. Nc3 g6 7. Be3 Bg7 8. Rc1
+O-O 9. b3
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Philidor Defense: Berger Variation"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C41"]
+
+1. e4 e5 2. Nf3 d6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Be7 6. Be2 O-O 7. O-O c5 8.
+Nf3 Nc6 9. Bg5 Be6 10. Re1
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
+
+[Event "Four Knights Game: Scotch Variation Accepted, Main Line"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Theory"]
+[Black "Theory"]
+[Result "*"]
+[ECO "C47"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8.
+exd5 O-O 9. O-O
+{ source: Lichess chess-openings ECO dataset (master game lines), accessed 2026-10-05 }
+*
